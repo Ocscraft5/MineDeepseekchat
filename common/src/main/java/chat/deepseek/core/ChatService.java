@@ -282,7 +282,6 @@ public final class ChatService {
         messages.add(ApiModels.Message.system(
                 "你是派对游戏主持人。生成一对中文词语用于“谁是卧底”：平民词和卧底词相近但不同。只输出一行，格式：平民词|卧底词"));
         messages.add(ApiModels.Message.user("生成一对词语"));
-        platform.send(host, Msg.literal("正在生成词语..."));
         client.complete(config, messages).whenComplete((completion, error) -> platform.runOnServer(() -> {
             if (error != null) {
                 reply(host, Errors.friendly(error));
@@ -306,8 +305,8 @@ public final class ChatService {
         for (UUID id : shuffled) {
             platform.showTitle(id, id.equals(spy) ? undercoverWord : civilian);
         }
-        reply(host, Msg.literal("词语已发送。卧底：" + platform.playerName(spy)
-                + "；平民词：" + civilian + "，卧底词：" + undercoverWord));
+        platform.log("undercover: civilian=" + civilian + " undercover=" + undercoverWord
+                + " spy=" + platform.playerName(spy));
     }
 
     private static final Pattern CRAFT_COUNT = Pattern.compile(
