@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft run directories
+run/
+*/run/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local dev helpers / test artifacts
+other/
+.m2-local/
+*.log
+client-*.log
+server-*.log
+build-v*.log
+
+# OS
+.DS_Store
+Thumbs.db

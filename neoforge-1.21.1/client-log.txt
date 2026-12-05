@@ -1,0 +1,27 @@
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :generateModMetadata UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :writeClientLegacyClasspath
+> Task :prepareClientRun
+
+> Task :prepareClientRun FAILED
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':prepareClientRun'.
+> Could not resolve all files for configuration ':neoForgeConfigOnly'.
+   > Could not download neoforge-21.1.206-moddev-config.json (net.neoforged:neoforge:21.1.206)
+      > Could not get resource 'https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.206/neoforge-21.1.206-moddev-config.json'.
+         > Could not GET 'https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.206/neoforge-21.1.206-moddev-config.json'. Received status code 502 from server: Bad Gateway
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 34s
+7 actionable tasks: 2 executed, 5 up-to-date

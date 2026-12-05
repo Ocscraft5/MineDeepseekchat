@@ -1,0 +1,10 @@
+// Adds the local NeoForge mirror before any project/plugin repositories so that
+// net.neoforged:neoforge resolves locally (maven.neoforged.net is unreachable here).
+allprojects {
+    repositories {
+        maven {
+            name = 'localNeoForgeMirror'
+            url = uri('file:///K:/grade_mod/deepseekchat/.m2-local')
+        }
+    }
+}
